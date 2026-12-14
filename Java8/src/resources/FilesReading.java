@@ -15,13 +15,26 @@ public class FilesReading {
         List<String[]> csvFileStore=new ArrayList<>();
         BufferedReader br= Files.newBufferedReader(Path.of(path));
         String line;
-        String[] headers=br.readLine().split(",");
-        Arrays.stream(headers).forEach(System.out::println);
+        if ((line = br.readLine()) != null) {
+            String[] headers = parseCsvLine(line);
+            Arrays.stream(headers).forEach(System.out::println);
+        }
         while((line=br.readLine())!=null){
-            csvFileStore.add(line.split(","));
+            csvFileStore.add(parseCsvLine(line));
         }
         br.close();
         return csvFileStore;
+    }
+
+    private static String[] parseCsvLine(String line) {
+        String[] tokens = line.split(",(?=([^\"]*\"[^\"]*\")*[^\"]*$)", -1);
+        for (int i = 0; i < tokens.length; i++) {
+            tokens[i] = tokens[i].trim();
+            if (tokens[i].startsWith("\"") && tokens[i].endsWith("\"") && tokens[i].length() >= 2) {
+                tokens[i] = tokens[i].substring(1, tokens[i].length() - 1);
+            }
+        }
+        return tokens;
     }
     public static void main(String[] args) throws IOException {
         String matchesPath="/Users/shavali/Documents/Java Learning/Java8/src/resources/matches.csv";
