@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ba50c571-1fab-40b2-ad21-2fc5ef5d8543" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Java8/src/normal/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Junit-IPL/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Junit-IPL/src/main/csv-files/deliveries.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Junit-IPL/src/main/csv-files/matches.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Rest Assured Project/src/test/java/tests/TestsExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../IPL-project/src/Solution/OwnScenarios.java" beforeDir="false" afterPath="$PROJECT_DIR$/../IPL-project/src/Solution/OwnScenarios.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Java8/src/resources/FilesReading.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Java8/src/resources/FilesReading.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.43844652972428" />
+      <entry key="MS500" value="3.495999662824201" />
+      <entry key="S2" value="5.953151571533368" />
+      <entry key="S5" value="7.348115084665927" />
+      <entry key="S10" value="8.066705695532336" />
+      <entry key="S30" value="8.660250460145496" />
+      <entry key="S60" value="8.826191564064015" />
+      <entry key="M2" value="8.912083688551558" />
+      <entry key="M5" value="8.964586800800026" />
+      <entry key="M10" value="8.982251969284134" />
+      <entry key="M15" value="8.988158748846029" />
+      <entry key="M30" value="8.99407475312902" />
+      <entry key="H1" value="8.997036220122911" />
+      <entry key="H2" value="8.99851782081117" />
+      <entry key="H4" value="8.999258838075518" />
+      <entry key="D1" value="8.999876462965258" />
+      <entry key="W1" value="8.999982351606103" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3481004606241656" />
+      <entry key="MS500" value="3.357234437815336" />
+      <entry key="S2" value="5.892361997044772" />
+      <entry key="S5" value="7.318929673191957" />
+      <entry key="S10" value="8.050889077524806" />
+      <entry key="S30" value="8.654642854896101" />
+      <entry key="S60" value="8.823340933432224" />
+      <entry key="M2" value="8.910646256586375" />
+      <entry key="M5" value="8.964008865664331" />
+      <entry key="M10" value="8.981962503379519" />
+      <entry key="M15" value="8.987965660490183" />
+      <entry key="M30" value="8.993978153321612" />
+      <entry key="H1" value="8.996987906295601" />
+      <entry key="H2" value="8.998493660414582" />
+      <entry key="H4" value="8.999246757006238" />
+      <entry key="D1" value="8.999874449332717" />
+      <entry key="W1" value="8.999982063941347" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3N31iseeZkYsYHHmwQr8Jt9BwLB" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "TestNG.<default>.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/shavali/Documents/Java Learning/selenium-toolshop 2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="selenium-toolshop-project" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="selenium-toolshop-project" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="&lt;default&gt;" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="selenium-toolshop-project" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="PACKAGE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.&lt;default&gt;" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.58" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.58" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ba50c571-1fab-40b2-ad21-2fc5ef5d8543" name="Changes" comment="" />
+      <created>1796461066968</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796461066968</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
